@@ -1,0 +1,44 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 密钥 / 环境变量 ----------
+.env
+.env.local
+*.pem
+
+# ---------- 后端数据与模型（大文件，不入库） ----------
+# 本地下载的 HF 模型
+backend/models/
+backend/data/models/
+# 图片 / 上传 / 字幕缓存等运行时数据
+backend/data/images/
+backend/data/uploads/
+backend/data/caption_cache/
+# Chroma 向量数据库
+backend/chroma_data/
+
+# ---------- 日志 ----------
+*.log
+
+# ---------- Node / 前端 ----------
+node_modules/
+frontend/build/
+frontend/dist/
+frontend/.vite/
+
+# ---------- 工具 / IDE ----------
+.reasonix/
+.idea/
+.vscode/
+*.swp
+
+# ---------- 系统文件 ----------
+.DS_Store
+Thumbs.db
